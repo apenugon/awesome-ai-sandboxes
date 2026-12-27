@@ -106,6 +106,7 @@ Long-lived virtual machines that stick around between sessions:
 - [exe.dev](https://exe.dev): Cloud Hypervisor VMs that take about two seconds to create. Driven over SSH or HTTPS.
 - [machine0](https://machine0.io): Persistent CPU and GPU VMs driven from a CLI, MCP or OpenAPI.
 - [PC Place](https://pc.place): Always-on Linux VMs with a desktop, from 1 GB to 256 GB RAM, billed by the minute up to a monthly cap. Pause keeps memory. Driven by REST API, CLI or MCP, and E2B's, Daytona's, Vercel Sandbox's and Modal's SDKs work by changing environment variables.
+- [Cubicle](https://cubicle.sh): KVM virtual machines with a desktop, billed per second. Pause keeps memory. Driven by HTTP API, CLI, SSH or a TypeScript SDK.
 
 ## Desktop and computer-use sandboxes
 
