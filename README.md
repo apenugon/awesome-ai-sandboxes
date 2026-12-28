@@ -28,6 +28,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Sprites](https://sprites.dev): A persistent Firecracker microVM per agent with a durable Linux filesystem. Checkpoint and restore.
 - [Novita](https://novita.ai/sandbox): Firecracker microVMs, built for teams with compliance or cost needs. Works with the E2B SDK by changing two environment variables.
 - [Tensorlake](https://tensorlake.ai): Stateful microVMs with live migration between machines, scaling to 5 million sandboxes per project.
+- [Phron](https://phron.net/products/sandboxes/): Two classes of Linux sandbox: gVisor-isolated, and VM sandboxes with their own kernel, Docker and a desktop. Both pause and resume with memory and files kept; the E2B libraries work with Phron Sandboxes.
 - [Prime Intellect Sandboxes](https://primeintellect.ai/sandboxes): Isolated Linux microVMs, each with its own kernel, built to run thousands of concurrent environments for RL training.
 - [InstaBox](https://instabox.sh/): Full Linux VMs from InsForge. TypeScript SDK only.
 - [Blaxel](https://blaxel.ai): Sandboxes resume from standby in under 25 ms and scale to zero after a few seconds idle. Acquired by Baseten.
