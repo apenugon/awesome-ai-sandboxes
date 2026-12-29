@@ -108,7 +108,7 @@ General-purpose app and deployment platforms that have added sandbox features fo
 
 ## Sandbox routers
 
-Open-source libraries and CLIs that run no sandbox infrastructure of their own — they dispatch to whichever provider you've configured (using your own credentials), giving a single interface across E2B, Daytona, Modal, Vercel and others:
+Libraries and CLIs that dispatch to whichever sandbox provider you configure, rather than hosting any infrastructure of their own:
 
 - [sandboxrouting](https://socket.dev/npm/package/sandboxrouting): Routes across 108+ sandbox providers. Picks one with free usage left and fails over when a provider refuses, tracking cost per sandbox. SDK, REST API, CLI or MCP server.
 - [ComputeSDK](https://github.com/vercel/computesdk): A TypeScript interface that dispatches to E2B, Modal, Railway, Daytona, Vercel and others based on your configured credentials.
