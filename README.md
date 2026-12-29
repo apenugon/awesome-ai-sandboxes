@@ -6,6 +6,7 @@ A curated list of sandboxes for running AI agents and AI-generated code in isola
 
 - [Managed sandbox platforms](#managed-sandbox-platforms)
 - [App platforms with sandboxes](#app-platforms-with-sandboxes)
+- [Sandbox routers](#sandbox-routers)
 - [WASM and isolate sandboxes](#wasm-and-isolate-sandboxes)
 - [Persistent VMs for agents](#persistent-vms-for-agents)
 - [Desktop and computer-use sandboxes](#desktop-and-computer-use-sandboxes)
@@ -87,6 +88,14 @@ General-purpose app and deployment platforms that have added sandbox features fo
 - [DigitalOcean Managed Agents](https://docs.digitalocean.com/products/managed-agents/): One microVM per agent, with a coding sandbox and Chromium. Public preview.
 - [DigitalOcean MicroVMs](https://docs.digitalocean.com/products/microvms/how-to/run-commands/): Isolated VMs that pause when idle and resume where they left off. Public preview.
 - [Heroku code execution sandboxes](https://www.heroku.com/blog/code-execution-sandbox-for-agents-on-heroku/): One-off dynos exposed as a tool in the agents API.
+
+## Sandbox routers
+
+Open-source libraries and CLIs that run no sandbox infrastructure of their own — they dispatch to whichever provider you've configured (using your own credentials), giving a single interface across E2B, Daytona, Modal, Vercel and others:
+
+- [sandboxrouting](https://socket.dev/npm/package/sandboxrouting): Routes across 108+ sandbox providers. Picks one with free usage left and fails over when a provider refuses, tracking cost per sandbox. SDK, REST API, CLI or MCP server.
+- [ComputeSDK](https://github.com/vercel/computesdk): A TypeScript interface that dispatches to E2B, Modal, Railway, Daytona, Vercel and others based on your configured credentials.
+- [cased/sandboxes](https://github.com/cased/sandboxes): A Python library and CLI for a standardized interface across E2B, Modal, Daytona, Hopx, Vercel, Sprites and experimental Cloudflare. Switch providers with a one-line change.
 
 ## WASM and isolate sandboxes
 
