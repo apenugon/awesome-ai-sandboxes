@@ -66,6 +66,17 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [LangSmith Sandboxes](https://docs.langchain.com/langsmith/sandboxes): Snapshot-and-fork sandboxes tied to the LangSmith platform and Deep Agents SDK. Private preview.
 - [Perplexity Sandbox API](https://docs.perplexity.ai/docs/agent-api/tools/sandbox): An isolated container tool inside Perplexity's Agent API, with no access to raw API keys or secrets.
 - [Bunny Sandbox](https://bunny.net/magic-containers/sandbox): Disposable gVisor sandboxes from Bunny's Magic Containers, with an agent pre-installed.
+- [Maritime](https://maritime.sh): Per-workload VM isolation with ephemeral Sandboxes and persistent "Agent Boxes" that wake in about 0.6 s and keep state at `/data`. TypeScript, Python, REST, CLI and MCP, priced $0.0055–$0.18/vCPU-hr with concurrency tiers from 5 to 500 machines.
+- [Oblien](https://oblien.com): Firecracker microVMs that sleep on idle and wake on request, with disk-snapshot versioning. TypeScript SDK and REST API from $5/mo, built around per-customer namespace isolation for resellers and MSPs.
+- [Mosaic Sandbox](https://sandbox.mosaicos.com): Firecracker/KVM microVMs for coding agents, $0.05/hr active (free while hibernating) with a roughly 1 s cold start and 280 ms warm start. REST, CLI, Python, TypeScript, Go, MCP or native SSH, with a persistent `/workspace` and optional air-gapped networking.
+- [Munito AI](https://munito.ai): Linux microVMs run with one CLI command (`munito agent ...`), positioned as an EU-compliant alternative to E2B and Daytona with data residency and zero data retention.
+- [Orble](https://docs.computesdk.com/providers/orble): Linux VMs with sudo and Docker access, memory snapshots and pause/resume, available through the ComputeSDK ecosystem.
+- [Runta](https://a16z.com/announcement/investing-in-runta/): A $20M a16z-backed "stateful sandbox" giving each agent an isolated, persistent computer with OS/network/credential access controls, spending caps and audit logging, positioned as systems infrastructure rather than "yet another sandbox cloud."
+- [Thunder Compute](https://thundercompute.com/products/sandboxes): Firecracker microVMs with GPU passthrough, priced explicitly against Modal and Daytona (an H100 at $2.95/hr).
+- [VoidRun](https://github.com/voidrun-ai): MicroVM-isolated sandboxes with sub-200 ms cold starts and auto-sleep/wake for effectively infinite runtime. Python and TypeScript SDKs plus a CLI cover code execution, filesystem operations, PTY sessions and background processes.
+- [Watasu](https://watasu.io): EU-resident, per-second-billed Linux sandboxes reachable over SSH, HTTP or an SDK, positioned as a data-residency alternative to E2B and Daytona.
+- [Groundbox](https://docs.computesdk.com/providers/groundbox): Firecracker VMs via ComputeSDK with pause/resume/snapshot (memory and disk preserved) and 24-hour preview URLs, $20/mo with a $1 free trial.
+- [StateSet Sandbox](https://docs.stateset.com): Self-hosted Kubernetes infrastructure with four selectable isolation runtimes (container, gVisor, Firecracker microVM or Kata/QEMU, gVisor by default), bundled with Claude Code and the StateSet CLI for commerce and inventory agents.
 
 ## App platforms with sandboxes
 
@@ -88,6 +99,8 @@ General-purpose app and deployment platforms that have added sandbox features fo
 - [DigitalOcean Managed Agents](https://docs.digitalocean.com/products/managed-agents/): One microVM per agent, with a coding sandbox and Chromium. Public preview.
 - [DigitalOcean MicroVMs](https://docs.digitalocean.com/products/microvms/how-to/run-commands/): Isolated VMs that pause when idle and resume where they left off. Public preview.
 - [Heroku code execution sandboxes](https://www.heroku.com/blog/code-execution-sandbox-for-agents-on-heroku/): One-off dynos exposed as a tool in the agents API.
+- [Chalk Sandboxes](https://chalk.ai/use-case/agent-sandboxes): Container-based sandboxes that run inside the customer's own cloud (BYOC), starting in under a second and scaling to thousands of concurrent workloads, from the Chalk feature-store platform.
+- [Inngest Sandboxes](https://www.inngest.com/docs): Isolated microVMs that boot in under a second, with pause/resume and snapshot/clone, surfaced directly inside durable-function run traces alongside steps, waits and retries. Python and TypeScript SDKs, in open beta on paid plans.
 
 ## Sandbox routers
 
@@ -117,6 +130,8 @@ Long-lived virtual machines that stick around between sessions:
 - [machine0](https://machine0.io): Persistent CPU and GPU VMs driven from a CLI, MCP or OpenAPI.
 - [PC Place](https://pc.place): Always-on Linux VMs with a desktop, from 1 GB to 256 GB RAM, billed by the minute up to a monthly cap. Pause keeps memory. Driven by REST API, CLI or MCP, and E2B's, Daytona's, Vercel Sandbox's and Modal's SDKs work by changing environment variables.
 - [Cubicle](https://cubicle.sh): KVM virtual machines with a desktop, billed per second. Pause keeps memory. Driven by HTTP API, CLI, SSH or a TypeScript SDK.
+- [boxd.sh](https://docs.boxd.sh): Hardware-isolated KVM microVMs that boot in under 10 ms (forks in under 200 ms), with sub-millisecond suspend/resume/hibernate and snapshot/checkpoint rollback. Persistent 100 GB disks billed only for storage while idle, with a TypeScript SDK and ready-made Claude and OpenAI adapters.
+- [Dedalus Machines](https://www.dedaluslabs.ai): Persistent VMs built on AWS that boot in about 50 ms, positioned against "fragile" ephemeral sandboxes for long-running, stateful agents.
 
 ## Desktop and computer-use sandboxes
 
@@ -128,6 +143,8 @@ Full GUI virtual desktops that an agent drives with screenshots and clicks, rath
 - [Cyberdesk](https://cyberdesk.io): Open-source virtual desktops on KubeVirt, self-hostable on any Kubernetes cluster.
 - [Computer Use Cloud](https://computeruse.run): A managed Linux desktop and browser in one sandbox, with a Python SDK and model-agnostic agent support.
 - [Panes](https://usepanes.com/?ref=list): Windows Server desktops for agents, driven over one remote MCP server, Python and TypeScript SDKs or a REST API, with live takeover in the browser. Desktop Excel, Word and PowerPoint activate with your own eligible Microsoft 365 plan. Billed by the second, with nothing charged while stopped.
+- [Kubi](https://docs.computesdk.com/providers/kubi): Disposable Linux desktop VMs (Debian 13, 4 vCPU/8 GB, EU region) via ComputeSDK, with pause/resume and snapshot-to-template, exposing a full desktop (screenshots, clicks, accessibility tree) through one TypeScript SDK.
+- [Cyqle](https://cyqle.in): Shared, browser-accessible cloud Linux desktops marketed as "your AI agent's own cloud computer," with a free tier and API.
 
 ## Mobile OS sandboxes
 
@@ -156,6 +173,7 @@ Isolated, agent-controllable browser sessions, for web automation and testing ra
 - [Telnyx Agent Browser](https://telnyx.com/products/agent-browser): Each session is an isolated Kubernetes pod behind a fail-closed egress proxy with a per-session domain allowlist.
 - [Cloudflare Kitesurf](https://blog.cloudflare.com/kitesurf/): A stateless agent-first browser that runs entirely in V8 isolates on Cloudflare Workers.
 - [B3IQ Browsers](https://b3iq.org/platform/browsers): Managed headless cloud browsers for AI agents with scrape, map, crawl, and interactive actions over SDK, CLI, and remote MCP.
+- [GetSolari](https://getsolari.com): Hardware-isolated microVMs with an 8 ms browser boot and 90 ms sandbox boot, auto-pause plus snapshot/rewind/fork. SDKs in five languages, with pricing from free to $2,000+/mo, claiming 4-15x lower end-to-end latency than Kernel and Browserbase.
 
 ## Hyperscalers
 
@@ -167,6 +185,7 @@ Sandbox offerings from the major cloud providers:
 - [Google Cloud Run sandboxes](https://cloud.google.com/blog/topics/developers-practitioners/google-cloud-run-sandboxes-are-in-public-preview): Lightweight isolation inside a Cloud Run instance. Public preview.
 - [Azure Container Apps dynamic sessions](https://learn.microsoft.com/en-us/azure/container-apps/sessions): Hyper-V boundaries, offered since 2024.
 - [Windows 365 for Agents](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-365-for-agents-now-in-public-preview-run-ai-agents/ba-p/4513479): Managed Cloud PCs for agents. US-only public preview.
+- [Volcano Engine AIO Sandbox](https://github.com/agent-infra/sandbox): ByteDance's container-based sandbox, open-sourced as SandboxFusion, bundling browser, shell and code-interpreter access in one instance, deployable on Volcano Engine's veFaas.
 
 ## Self-hosted
 
