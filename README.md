@@ -29,7 +29,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Sprites](https://sprites.dev): A persistent Firecracker microVM per agent with a durable Linux filesystem. Checkpoint and restore.
 - [Novita](https://novita.ai/sandbox): Firecracker microVMs, built for teams with compliance or cost needs. Works with the E2B SDK by changing two environment variables.
 - [Tensorlake](https://tensorlake.ai): Stateful microVMs with live migration between machines, scaling to 5 million sandboxes per project.
-- [Phron](https://phron.net/products/sandboxes/): Two classes of Linux sandbox: gVisor-isolated, and VM sandboxes with their own kernel, Docker and a desktop. Both pause and resume with memory and files kept; the E2B libraries work with Phron Sandboxes.
+- [Phron](https://phron.net/products/sandboxes/): Two classes of Linux sandbox, gVisor-isolated or VM with its own kernel and desktop, both pausable with memory kept. The E2B libraries work with Phron Sandboxes.
 - [Prime Intellect Sandboxes](https://primeintellect.ai/sandboxes): Isolated Linux microVMs, each with its own kernel, built to run thousands of concurrent environments for RL training.
 - [InstaBox](https://instabox.sh/): Full Linux VMs from InsForge. TypeScript SDK only.
 - [Blaxel](https://blaxel.ai): Sandboxes resume from standby in under 25 ms and scale to zero after a few seconds idle. Acquired by Baseten.
@@ -133,7 +133,7 @@ Long-lived virtual machines that stick around between sessions:
 - [Heaven](https://heaven.dev): One persistent Linux VM per agent, driven by CLI, API, SSH or MCP.
 - [exe.dev](https://exe.dev): Cloud Hypervisor VMs that take about two seconds to create. Driven over SSH or HTTPS.
 - [machine0](https://machine0.io): Persistent CPU and GPU VMs driven from a CLI, MCP or OpenAPI.
-- [PC Place](https://pc.place): Always-on Linux VMs with a desktop, from 1 GB to 256 GB RAM, billed by the minute up to a monthly cap. Pause keeps memory. Driven by REST API, CLI or MCP, and E2B's, Daytona's, Vercel Sandbox's and Modal's SDKs work by changing environment variables.
+- [PC Place](https://pc.place): Always-on Linux VMs with a desktop, from 1 GB to 256 GB RAM, billed by the minute up to a monthly cap. E2B's, Daytona's, Vercel Sandbox's and Modal's SDKs work by changing environment variables.
 - [Cubicle](https://cubicle.sh): KVM virtual machines with a desktop, billed per second. Pause keeps memory. Driven by HTTP API, CLI, SSH or a TypeScript SDK.
 - [boxd.sh](https://docs.boxd.sh): Hardware-isolated KVM microVMs that boot in under 10 ms (forks in under 200 ms), with sub-millisecond suspend/resume/hibernate and snapshot/checkpoint rollback. Persistent 100 GB disks billed only for storage while idle, with a TypeScript SDK and ready-made Claude and OpenAI adapters.
 - [Dedalus Machines](https://www.dedaluslabs.ai): Persistent VMs built on AWS that boot in about 50 ms, positioned against "fragile" ephemeral sandboxes for long-running, stateful agents.
@@ -148,7 +148,7 @@ Full GUI virtual desktops that an agent drives with screenshots and clicks, rath
 - [Simular](https://www.simular.ai): A cloud computer shared by existing coding agents (Claude Code, Codex, Cursor, ChatGPT) over one remote MCP server.
 - [Cyberdesk](https://cyberdesk.io): Open-source virtual desktops on KubeVirt, self-hostable on any Kubernetes cluster.
 - [Computer Use Cloud](https://computeruse.run): A Linux desktop and browser sharing one sandbox, with a Python SDK and model-agnostic agent support. Preview, waitlist only — the hosted API isn't live yet.
-- [Panes](https://usepanes.com/?ref=list): Windows Server desktops for agents, driven over one remote MCP server, Python and TypeScript SDKs or a REST API, with live takeover in the browser. Desktop Excel, Word and PowerPoint activate with your own eligible Microsoft 365 plan. Billed by the second, with nothing charged while stopped.
+- [Panes](https://usepanes.com/?ref=list): Windows Server desktops for agents with live browser takeover, billed by the second with nothing charged while stopped. Desktop Excel, Word and PowerPoint activate with your own Microsoft 365 plan.
 - [Kubi](https://trykubi.com): Disposable Linux desktop VMs (Debian 13, 4 vCPU/8 GB, EU region), with pause/resume and snapshot-to-template, exposing a full desktop (screenshots, clicks, accessibility tree) through one TypeScript SDK.
 - [Cubicles](https://cubicles.cloud): Persistent, browser-accessible desktop computers for agents, pre-installed with Chrome, VS Code, Docker and agent frameworks like Claude Code and Codex. Subscription pricing from $12/mo, sleep when idle with files kept. Not the same product as Cubicle (cubicle.sh).
 
@@ -162,9 +162,9 @@ Cloud Android and iOS devices or simulators that agents can read and control:
 - [GBOX](https://gbox.ai): Agent-operable Android environments for app development, testing and mobile automation.
 - [Argent Cloud](https://argent.swmansion.com/cloud/): Dedicated Apple hardware with ready-to-use iOS simulators for agents, from Software Mansion's open-source Argent toolkit.
 - [Alibaba Cloud Phone (AgentBay)](https://www.alibabacloud.com/help/ecp/what-is-cloud-phone-mobile-use-agent): Remote Android instances with an agent layer (MobileClaw) running each task in its own isolated cloud container.
-- [Google Developer Device Platform](https://cloud.google.com/products/developer-device-platform): On-demand access to real physical Android devices and virtual emulators, pay-per-minute, with an agent skill for Claude Code, Antigravity and ChatGPT.
+- [Google Developer Device Platform](https://cloud.google.com/products/developer-device-platform): On-demand access to real physical Android devices and virtual emulators, pay-per-minute.
 - [TestMu Embody](https://www.testmuai.com/embody/): Real iPhones and Android phones, iOS simulators and Android emulators, plus macOS and Linux desktops, that agents control through one hosted MCP server.
-- [Emuly](https://emuly.xyz): Free, open-source (MIT) cloud Android phones for agents. Each phone is an isolated emulator in the user's own GitHub Codespace; agents install APKs, tap, read the screen and stream video over an HTTP API, CLI and agent skill.
+- [Emuly](https://emuly.xyz): Free, open-source (MIT) cloud Android phones for agents, each an isolated emulator running in the user's own GitHub Codespace.
 
 ## Browser-use sandboxes
 
