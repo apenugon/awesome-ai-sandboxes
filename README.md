@@ -108,6 +108,7 @@ Open-source libraries and CLIs that run no sandbox infrastructure of their own â
 - [sandboxrouting](https://socket.dev/npm/package/sandboxrouting): Routes across 108+ sandbox providers. Picks one with free usage left and fails over when a provider refuses, tracking cost per sandbox. SDK, REST API, CLI or MCP server.
 - [ComputeSDK](https://github.com/vercel/computesdk): A TypeScript interface that dispatches to E2B, Modal, Railway, Daytona, Vercel and others based on your configured credentials.
 - [cased/sandboxes](https://github.com/cased/sandboxes): A Python library and CLI for a standardized interface across E2B, Modal, Daytona, Hopx, Vercel, Sprites and experimental Cloudflare. Switch providers with a one-line change.
+- [Sandcovery](https://www.sandcovery.com): Routes across 133+ sandbox providers by price, start time or uptime, with no markup on your own provider keys and a 50 free-vCPU-hour/month tier. CLI, npm and PyPI packages, beta status.
 
 ## WASM and isolate sandboxes
 
