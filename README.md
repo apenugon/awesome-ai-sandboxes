@@ -145,6 +145,7 @@ Full GUI virtual desktops that an agent drives with screenshots and clicks, rath
 - [Panes](https://usepanes.com/?ref=list): Windows Server desktops for agents, driven over one remote MCP server, Python and TypeScript SDKs or a REST API, with live takeover in the browser. Desktop Excel, Word and PowerPoint activate with your own eligible Microsoft 365 plan. Billed by the second, with nothing charged while stopped.
 - [Kubi](https://trykubi.com): Disposable Linux desktop VMs (Debian 13, 4 vCPU/8 GB, EU region), with pause/resume and snapshot-to-template, exposing a full desktop (screenshots, clicks, accessibility tree) through one TypeScript SDK.
 - [Cyqle](https://cyqle.in): Shared, browser-accessible cloud Linux desktops marketed as "your AI agent's own cloud computer," with a free tier and API.
+- [Cubicles](https://cubicles.cloud): Persistent, browser-accessible desktop computers for agents, pre-installed with Chrome, VS Code, Docker and agent frameworks like Claude Code and Codex. Subscription pricing from $12/mo, sleep when idle with files kept. Not the same product as Cubicle (cubicle.sh).
 
 ## Mobile OS sandboxes
 
