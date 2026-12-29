@@ -70,12 +70,12 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Oblien](https://oblien.com): Firecracker microVMs that sleep on idle and wake on request, with disk-snapshot versioning. TypeScript SDK and REST API from $5/mo, built around per-customer namespace isolation for resellers and MSPs.
 - [Mosaic Sandbox](https://sandbox.mosaicos.com): Firecracker/KVM microVMs for coding agents, $0.05/hr active (free while hibernating) with a roughly 1 s cold start and 280 ms warm start. REST, CLI, Python, TypeScript, Go, MCP or native SSH, with a persistent `/workspace` and optional air-gapped networking.
 - [Munito AI](https://munito.ai): Linux microVMs run with one CLI command (`munito agent ...`), positioned as an EU-compliant alternative to E2B and Daytona with data residency and zero data retention.
-- [Orble](https://docs.computesdk.com/providers/orble): Linux VMs with sudo and Docker access, memory snapshots and pause/resume, available through the ComputeSDK ecosystem.
+- [Orble](https://orble.tech): Linux VMs with sudo and Docker access, memory snapshots and pause/resume, available through the ComputeSDK ecosystem.
 - [Runta](https://a16z.com/announcement/investing-in-runta/): A $20M a16z-backed "stateful sandbox" giving each agent an isolated, persistent computer with OS/network/credential access controls, spending caps and audit logging, positioned as systems infrastructure rather than "yet another sandbox cloud."
 - [Thunder Compute](https://thundercompute.com/products/sandboxes): Firecracker microVMs with GPU passthrough, priced explicitly against Modal and Daytona (an H100 at $2.95/hr).
 - [VoidRun](https://github.com/voidrun-ai): MicroVM-isolated sandboxes with sub-200 ms cold starts and auto-sleep/wake for effectively infinite runtime. Python and TypeScript SDKs plus a CLI cover code execution, filesystem operations, PTY sessions and background processes.
 - [Watasu](https://watasu.io): EU-resident, per-second-billed Linux sandboxes reachable over SSH, HTTP or an SDK, positioned as a data-residency alternative to E2B and Daytona.
-- [Groundbox](https://docs.computesdk.com/providers/groundbox): Firecracker VMs via ComputeSDK with pause/resume/snapshot (memory and disk preserved) and 24-hour preview URLs, $20/mo with a $1 free trial.
+- [Groundbox](https://groundbox.dev): Firecracker VMs via ComputeSDK with pause/resume/snapshot (memory and disk preserved) and 24-hour preview URLs, $20/mo with a $1 free trial.
 - [StateSet Sandbox](https://docs.stateset.com): Self-hosted Kubernetes infrastructure with four selectable isolation runtimes (container, gVisor, Firecracker microVM or Kata/QEMU, gVisor by default), bundled with Claude Code and the StateSet CLI for commerce and inventory agents.
 
 ## App platforms with sandboxes
@@ -143,7 +143,7 @@ Full GUI virtual desktops that an agent drives with screenshots and clicks, rath
 - [Cyberdesk](https://cyberdesk.io): Open-source virtual desktops on KubeVirt, self-hostable on any Kubernetes cluster.
 - [Computer Use Cloud](https://computeruse.run): A managed Linux desktop and browser in one sandbox, with a Python SDK and model-agnostic agent support.
 - [Panes](https://usepanes.com/?ref=list): Windows Server desktops for agents, driven over one remote MCP server, Python and TypeScript SDKs or a REST API, with live takeover in the browser. Desktop Excel, Word and PowerPoint activate with your own eligible Microsoft 365 plan. Billed by the second, with nothing charged while stopped.
-- [Kubi](https://docs.computesdk.com/providers/kubi): Disposable Linux desktop VMs (Debian 13, 4 vCPU/8 GB, EU region) via ComputeSDK, with pause/resume and snapshot-to-template, exposing a full desktop (screenshots, clicks, accessibility tree) through one TypeScript SDK.
+- [Kubi](https://trykubi.com): Disposable Linux desktop VMs (Debian 13, 4 vCPU/8 GB, EU region) via ComputeSDK, with pause/resume and snapshot-to-template, exposing a full desktop (screenshots, clicks, accessibility tree) through one TypeScript SDK.
 - [Cyqle](https://cyqle.in): Shared, browser-accessible cloud Linux desktops marketed as "your AI agent's own cloud computer," with a free tier and API.
 
 ## Mobile OS sandboxes
