@@ -38,7 +38,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Runloop](https://runloop.ai): MicroVM devboxes on a custom bare-metal hypervisor, booting in under two seconds from cached blueprints. Built-in benchmarks such as SWE-bench. GPU blueprints available.
 - [Tangle](https://tangle.tools/services/sandbox): Docker containers by default, with Firecracker or hardware TEEs as options.
 - [Freestyle](https://freestyle.sh): Micro-VMs on its own Rust KVM hypervisor. Can clone a running VM's memory without pausing it.
-- [Upstash Box](https://upstash.com/box): Agent sandbox from Upstash. Not the same product as Boat, formerly Box by Ascii.
+- [Upstash Box](https://upstash.com/box): Agent sandbox from Upstash. Not the same product as [Boat](https://boat.dev), formerly Box by Ascii.
 - [Tenki](https://tenki.cloud/products/sandbox): Disposable full Linux VMs that boot in under a second and bill per second. Also sells CI runners.
 - [Sail (Sailboxes)](https://sailresearch.com/sailboxes): Persistent VMs that sleep while idle. SDK also covers Sail's inference product.
 - [Isorun](https://isorun.ai): Firecracker microVMs that boot in about 27 ms.
@@ -150,7 +150,7 @@ Full GUI virtual desktops that an agent drives with screenshots and clicks, rath
 - [Computer Use Cloud](https://computeruse.run): A Linux desktop and browser sharing one sandbox, with a Python SDK and model-agnostic agent support. Preview, waitlist only — the hosted API isn't live yet.
 - [Panes](https://usepanes.com/?ref=list): Windows Server desktops for agents with live browser takeover, billed by the second with nothing charged while stopped. Desktop Excel, Word and PowerPoint activate with your own Microsoft 365 plan.
 - [Kubi](https://trykubi.com): Disposable Linux desktop VMs (Debian 13, 4 vCPU/8 GB, EU region), with pause/resume and snapshot-to-template, exposing a full desktop (screenshots, clicks, accessibility tree) through one TypeScript SDK.
-- [Cubicles](https://cubicles.cloud): Persistent, browser-accessible desktop computers for agents, pre-installed with Chrome, VS Code, Docker and agent frameworks like Claude Code and Codex. Sleep when idle with files kept. Not the same product as Cubicle (cubicle.sh).
+- [Cubicles](https://cubicles.cloud): Persistent, browser-accessible desktop computers for agents, pre-installed with Chrome, VS Code, Docker and agent frameworks like Claude Code and Codex. Sleep when idle with files kept. Not the same product as [Cubicle](https://cubicle.sh).
 
 ## Mobile OS sandboxes
 
@@ -220,8 +220,8 @@ Lightweight sandbox runtimes that run directly on your own machine:
 - [microsandbox](https://microsandbox.dev): Apache-2.0 local microVM runtime with SDKs. Documents Linux, macOS and Windows hosts and needs no long-running server.
 - [BoxLite](https://boxlite.ai/oss): An embeddable microVM runtime with no daemon and no root, running on macOS and Linux.
 - [Docker Sandboxes](https://docs.docker.com/ai/sandboxes-api/install/): Experimental JavaScript and TypeScript SDK. Cloud Sandboxes run the same microVM on Docker-managed compute.
-- [Celesto](https://celesto.ai): KVM-backed microVMs, using Firecracker on Linux and QEMU on macOS. Formerly called SmolVM, unrelated to the smol machines entry in this list.
-- [SmolVM (smol machines)](https://smolmachines.com): Open-source microVM engine, plus a hosted smol cloud. Unrelated to Celesto despite the shared former name.
+- [Celesto](https://celesto.ai): KVM-backed microVMs, using Firecracker on Linux and QEMU on macOS. Formerly called SmolVM. Not the same product as [SmolVM (smol machines)](https://smolmachines.com).
+- [SmolVM (smol machines)](https://smolmachines.com): Open-source microVM engine, plus a hosted smol cloud.
 - [Minimal](https://minimal.dev): Declarative libkrun microVM sandboxes for coding agents, on Linux and macOS. Command: `min`.
 - [kumoba](https://docs.rs/crate/kumoba): Local libkrun microVMs, also a Rust crate.
 - [brood-box](https://github.com/stacklok/brood-box): A CLI that runs coding agents in libkrun microVMs.
