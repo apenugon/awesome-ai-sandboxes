@@ -77,7 +77,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Groundbox](https://groundbox.dev): Firecracker VMs with pause/resume/snapshot (memory and disk preserved) and 24-hour preview URLs, $20/mo with a $1 free trial.
 - [StateSet Sandbox](https://docs.stateset.com): Self-hosted Kubernetes infrastructure with four selectable isolation runtimes (container, gVisor, Firecracker microVM or Kata/QEMU, gVisor by default), bundled with Claude Code and the StateSet CLI for commerce and inventory agents.
 - [Cyqle](https://cyqle.in): Marketed as "your AI agent's own cloud computer," with a free tier and API. Isolation technology and GUI-desktop specifics are unconfirmed from public sources.
-- [Kedge](https://kedge.dev): Per-sandbox dedicated Linux-kernel VMs with millisecond scale-to-zero resume via post-init snapshotting, forkable with memory and filesystem intact, bundled with a globally replicated SQLite database. Exposed via the `@computesdk/kedge` provider supporting Node, Python, Ruby, Deno, Bash and C runtimes at 1-32 vCPU.
+- [Kedge](https://kedge.dev): Per-sandbox dedicated Linux-kernel VMs with millisecond scale-to-zero resume, forkable with memory and filesystem intact, bundled with a globally replicated SQLite database.
 
 ## App platforms with sandboxes
 
@@ -102,9 +102,9 @@ General-purpose app and deployment platforms that have added sandbox features fo
 - [Heroku code execution sandboxes](https://www.heroku.com/blog/code-execution-sandbox-for-agents-on-heroku/): One-off dynos exposed as a tool in the agents API.
 - [Chalk Sandboxes](https://chalk.ai/use-case/agent-sandboxes): Container-based sandboxes that run inside the customer's own cloud (BYOC), starting in under a second and scaling to thousands of concurrent workloads, from the Chalk feature-store platform.
 - [Inngest Sandboxes](https://www.inngest.com/docs): Isolated microVMs that boot in under a second, with pause/resume and snapshot/clone, surfaced directly inside durable-function run traces alongside steps, waits and retries. Python and TypeScript SDKs, in open beta on paid plans.
-- [Zerops Box](https://zerops.io): Firecracker microVMs (full kernel, disk and network per box, not containers) within the Zerops PaaS, with free instant snapshots and forks (including live memory) and zero-cost "parking" that releases CPU/RAM while billing only disk. Paired with the Zerops Mate AI agent, which stages work through Draft, Preview, Stage and Production gates.
-- [DeepInfra Sandboxes](https://docs.deepinfra.com/sandboxes/overview): Kata Containers on QEMU/KVM microVMs with a dedicated kernel per sandbox, about 1 s boot from a warm pool (up to 2 min for large custom images), per-second billing, capped at 50 concurrent sandboxes per account. `/workspace` persists with a 24-hour auto-stop, inbound connections and SMTP are blocked, and it reuses your existing DeepInfra API key.
-- [Genspark SB-Box](https://genspark.ai): Hardware-virtualized VM sandboxes (a full kernel per sandbox) that create or resume from snapshot in 0.35-1.7 s, with freeze/resume, clone and rollback across up to 5 archived versions. Gated entirely behind paid Genspark plans with per-plan concurrency caps; no confirmed relation to E2B despite Genspark being an E2B customer elsewhere.
+- [Zerops Box](https://zerops.io): Firecracker microVMs within the Zerops PaaS, with free instant snapshots/forks and zero-cost "parking" that releases CPU/RAM while billing only disk.
+- [DeepInfra Sandboxes](https://docs.deepinfra.com/sandboxes/overview): Kata Containers on QEMU/KVM microVMs with about a 1 s boot, reusing your existing DeepInfra API key. Inbound connections and SMTP are blocked.
+- [Genspark SB-Box](https://genspark.ai): Hardware-virtualized VM sandboxes that resume from snapshot in 0.35-1.7 s, with clone and rollback across archived versions. Gated behind paid Genspark plans.
 
 ## Sandbox routers
 
@@ -137,7 +137,7 @@ Long-lived virtual machines that stick around between sessions:
 - [Cubicle](https://cubicle.sh): KVM virtual machines with a desktop, billed per second. Pause keeps memory. Driven by HTTP API, CLI, SSH or a TypeScript SDK.
 - [boxd.sh](https://docs.boxd.sh): Hardware-isolated KVM microVMs that boot in under 10 ms (forks in under 200 ms), with sub-millisecond suspend/resume/hibernate and snapshot/checkpoint rollback. Persistent 100 GB disks billed only for storage while idle, with a TypeScript SDK and ready-made Claude and OpenAI adapters.
 - [Dedalus Machines](https://www.dedaluslabs.ai): Persistent VMs built on AWS that boot in about 50 ms, positioned against "fragile" ephemeral sandboxes for long-running, stateful agents.
-- [Amika](https://amika.dev): VM-level isolated "devboxes" that wrap your own Claude Code, Codex or OpenCode subscriptions rather than metering tokens, triggerable from web, Slack, GitHub, CLI or API to auto-fix production errors or implement Slack-requested changes with live previews. Free for teams of 3 or fewer on your own compute.
+- [Amika](https://amika.dev): VM-level isolated "devboxes" that wrap your own Claude Code or Codex subscription rather than metering tokens, triggerable from Slack or GitHub to auto-fix production errors.
 
 ## Desktop and computer-use sandboxes
 
@@ -211,7 +211,7 @@ Open-source sandbox platforms you run and operate yourself:
 - [PillDrops](https://pilldrops.com): Self-hostable KVM microVM code-execution API.
 - [nono](https://github.com/lukehinds/nono): Kernel-enforced capability sandboxing with Landlock on Linux and Seatbelt on macOS, no containers or VMs required.
 - [HighClaws](https://highclaws.com/): Open-source cloud sandboxes for Hermes agents on Proxmox, with web console, shared browser, automatic backups and multi-tenant billing.
-- [Byggflow Sandbox](https://github.com/byggflow/sandbox): Open-source `sandboxd`/`sbx` daemon with three selectable isolation tiers (Docker+runc, Docker+gVisor or Firecracker microVMs), single-digit-millisecond creation via a pre-warmed pool. TypeScript, Go and Python SDKs plus an MCP server for direct agent tool-calling; self-hosted via shell script or Docker image, no vendor pricing.
+- [Byggflow Sandbox](https://github.com/byggflow/sandbox): Open-source daemon with three selectable isolation tiers (Docker+runc, Docker+gVisor or Firecracker microVMs) and single-digit-millisecond creation from a pre-warmed pool.
 
 ## Local-first
 
