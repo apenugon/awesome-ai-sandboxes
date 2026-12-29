@@ -35,7 +35,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Blaxel](https://blaxel.ai): Sandboxes resume from standby in under 25 ms and scale to zero after a few seconds idle. Acquired by Baseten.
 - [CodeSandbox](https://codesandbox.io): VM snapshots from a long-running product. Now owned by Together.
 - [Superserve](https://www.superserve.ai): Durable Firecracker microVMs that pause indefinitely and resume instantly.
-- [Runloop](https://runloop.ai): Micro-VM devboxes on a custom bare-metal hypervisor, booting in under two seconds from cached blueprints. Built-in benchmarks such as SWE-bench. GPU blueprints available.
+- [Runloop](https://runloop.ai): MicroVM devboxes on a custom bare-metal hypervisor, booting in under two seconds from cached blueprints. Built-in benchmarks such as SWE-bench. GPU blueprints available.
 - [Tangle](https://tangle.tools/services/sandbox): Docker containers by default, with Firecracker or hardware TEEs as options.
 - [Freestyle](https://freestyle.sh): Micro-VMs on its own Rust KVM hypervisor. Can clone a running VM's memory without pausing it.
 - [Upstash Box](https://upstash.com/box): Agent sandbox from Upstash. Not the same product as Boat, formerly Box by Ascii.
@@ -61,7 +61,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Prized](https://prized.dev): Cloud boxes and sandboxes that pause, resume and fork, billed per second.
 - [getrollouts.dev](https://getrollouts.dev): E2B-compatible, so it uses E2B's SDKs. Swiss-hosted.
 - [LumiCage](https://lumicage.dev): E2B-compatible, with an MCP server.
-- [B3IQ](https://b3iq.org/platform/sandboxes): Isolated Linux microVMs with snapshots, forking, egress Vault secret injection, remote MCP, and TypeScript/Python SDKs.
+- [B3IQ](https://b3iq.org/platform/sandboxes): Isolated Linux microVMs with snapshots, forking, egress Vault secret injection, remote MCP and TypeScript/Python SDKs.
 - [Baseten Sandboxes](https://docs.baseten.co): Stateful, pause/resumable microVMs built on Blaxel's technology after Baseten's acquisition of Blaxel.
 - [LangSmith Sandboxes](https://docs.langchain.com/langsmith/sandboxes): Snapshot-and-fork sandboxes tied to the LangSmith platform and Deep Agents SDK. Private preview.
 - [Bunny Sandbox](https://bunny.net/magic-containers/sandbox): Disposable gVisor sandboxes from Bunny's Magic Containers, with an agent pre-installed.
@@ -74,7 +74,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Thunder Compute](https://thundercompute.com/products/sandboxes): Firecracker microVMs with GPU passthrough, priced explicitly against Modal and Daytona (an H100 at $2.95/hr).
 - [VoidRun](https://github.com/voidrun-ai): MicroVM-isolated sandboxes with sub-200 ms cold starts and auto-sleep/wake for effectively infinite runtime. Python and TypeScript SDKs plus a CLI cover code execution, filesystem operations, PTY sessions and background processes.
 - [Watasu](https://watasu.io): EU-resident, per-second-billed Linux sandboxes reachable over SSH, HTTP or an SDK, positioned as a data-residency alternative to E2B and Daytona.
-- [Groundbox](https://groundbox.dev): Firecracker VMs with pause/resume/snapshot (memory and disk preserved) and 24-hour preview URLs, $20/mo with a $1 free trial.
+- [Groundbox](https://groundbox.dev): Firecracker microVMs with pause/resume/snapshot (memory and disk preserved) and 24-hour preview URLs, $20/mo with a $1 free trial.
 - [StateSet Sandbox](https://docs.stateset.com): Self-hosted Kubernetes infrastructure with four selectable isolation runtimes (container, gVisor, Firecracker microVM or Kata/QEMU, gVisor by default), bundled with Claude Code and the StateSet CLI for commerce and inventory agents.
 - [Cyqle](https://cyqle.in): Marketed as "your AI agent's own cloud computer," with a free tier and API. Isolation technology and GUI-desktop specifics are unconfirmed from public sources.
 - [Kedge](https://kedge.dev): Per-sandbox dedicated Linux-kernel VMs with millisecond scale-to-zero resume, forkable with memory and filesystem intact, bundled with a globally replicated SQLite database.
@@ -88,7 +88,7 @@ General-purpose app and deployment platforms that have added sandbox features fo
 - [Railway Sandboxes](https://railway.com/sandboxes): Isolated Linux VMs that can join your project's private network to reach its databases.
 - [Ona](https://ona.com): Formerly Gitpod. Runs a team of coding agents in ephemeral sandboxed environments, editable from an embedded VS Code.
 - [Deno Sandbox](https://deno.com/sandbox): Firecracker microVMs on Deno Deploy, which is being sunset in April 2027.
-- [Namespace](https://namespace.so/compute/sandbox): Linux devboxes expose /dev/kvm for nested virtualization. macOS on Apple Silicon, and Windows in early access.
+- [Namespace](https://namespace.so/compute/sandbox): Linux devboxes expose `/dev/kvm` for nested virtualization. macOS on Apple Silicon, and Windows in early access.
 - [Archil](https://archil.com): Durable shared disks for agents, with sandboxes that run against them.
 - [Northflank](https://northflank.com): Kata Containers with Cloud Hypervisor, with Firecracker and gVisor chosen per workload. Runs next to your APIs and databases. GPU sandboxes also available.
 - [Koyeb](https://koyeb.com/docs/sandboxes): Public-preview sandboxes for both CPU and GPU workloads. Auto-deleted a maximum of 24 hours after creation.
@@ -104,7 +104,7 @@ General-purpose app and deployment platforms that have added sandbox features fo
 - [Inngest Sandboxes](https://www.inngest.com/docs): Isolated microVMs that boot in under a second, with pause/resume and snapshot/clone, surfaced directly inside durable-function run traces alongside steps, waits and retries. Python and TypeScript SDKs, in open beta on paid plans.
 - [Zerops Box](https://zerops.io): Firecracker microVMs within the Zerops PaaS, with free instant snapshots/forks and zero-cost "parking" that releases CPU/RAM while billing only disk.
 - [DeepInfra Sandboxes](https://docs.deepinfra.com/sandboxes/overview): Kata Containers on QEMU/KVM microVMs with about a 1 s boot, reusing your existing DeepInfra API key. Inbound connections and SMTP are blocked.
-- [Genspark SB-Box](https://genspark.ai): Hardware-virtualized VM sandboxes that resume from snapshot in 0.35-1.7 s, with clone and rollback across archived versions. Gated behind paid Genspark plans.
+- [Genspark SB-Box](https://genspark.ai): Hardware-virtualized VM sandboxes that resume from snapshot in 0.35–1.7 s, with clone and rollback across archived versions. Gated behind paid Genspark plans.
 
 ## Sandbox routers
 
@@ -120,7 +120,7 @@ Open-source libraries and CLIs that run no sandbox infrastructure of their own �
 Sandboxes that isolate with WebAssembly or a JS engine's isolate primitive, rather than a VM or container boundary:
 
 - [Cloudflare Dynamic Workers](https://developers.cloudflare.com/dynamic-workers): Runs AI-generated code in V8 isolates, the same primitive behind Cloudflare Workers. Millisecond startup, discarded after each execution.
-- [unkernel](https://github.com/pithings/unkernel): A real Linux kernel compiled to WebAssembly. The unkernel-sandbox project wraps it in an OpenSandbox-compatible API for agents, with sub-200ms cold starts.
+- [unkernel](https://github.com/pithings/unkernel): A real Linux kernel compiled to WebAssembly. The unkernel-sandbox project wraps it in an OpenSandbox-compatible API for agents, with sub-200 ms cold starts.
 - [Wassette](https://github.com/microsoft/wassette): Microsoft's runtime for MCP tools compiled to WebAssembly Components, running on Wasmtime with less overhead than a container.
 
 ## Persistent VMs for agents
@@ -128,7 +128,7 @@ Sandboxes that isolate with WebAssembly or a JS engine's isolate primitive, rath
 Long-lived virtual machines that stick around between sessions:
 
 - [Boat](https://boat.dev): Persistent Ubuntu VMs, formerly Box by Ascii. Python and TypeScript SDKs.
-- [OpenComputer](https://opencomputer.dev): Persistent cloud VMs with TypeScript and Python SDKs.
+- [OpenComputer](https://opencomputer.dev): Persistent cloud VMs with Python and TypeScript SDKs.
 - [Agent37](https://agent37.com): Persistent agent sandboxes over a REST API.
 - [Heaven](https://heaven.dev): One persistent Linux VM per agent, driven by CLI, API, SSH or MCP.
 - [exe.dev](https://exe.dev): Cloud Hypervisor VMs that take about two seconds to create. Driven over SSH or HTTPS.
@@ -178,8 +178,8 @@ Isolated, agent-controllable browser sessions, for web automation and testing ra
 - [Firecrawl Browser Sandbox](https://docs.firecrawl.dev/features/browser): An isolated, fully managed container per agent session, pre-loaded with Playwright.
 - [Telnyx Agent Browser](https://telnyx.com/products/agent-browser): Each session is an isolated Kubernetes pod behind a fail-closed egress proxy with a per-session domain allowlist.
 - [Cloudflare Kitesurf](https://blog.cloudflare.com/kitesurf/): A stateless agent-first browser that runs entirely in V8 isolates on Cloudflare Workers.
-- [B3IQ Browsers](https://b3iq.org/platform/browsers): Managed headless cloud browsers for AI agents with scrape, map, crawl, and interactive actions over SDK, CLI, and remote MCP.
-- [GetSolari](https://getsolari.com): Hardware-isolated microVMs with an 8 ms browser boot and 90 ms sandbox boot, auto-pause plus snapshot/rewind/fork. SDKs in five languages, with pricing from free to $2,000+/mo, claiming 4-15x lower end-to-end latency than Kernel and Browserbase.
+- [B3IQ Browsers](https://b3iq.org/platform/browsers): Managed headless cloud browsers for AI agents with scrape, map, crawl and interactive actions over SDK, CLI and remote MCP.
+- [GetSolari](https://getsolari.com): Hardware-isolated microVMs with an 8 ms browser boot and 90 ms sandbox boot, auto-pause plus snapshot/rewind/fork. SDKs in five languages, with pricing from free to $2,000+/mo, claiming 4–15x lower end-to-end latency than Kernel and Browserbase.
 
 ## Hyperscalers
 
@@ -218,7 +218,7 @@ Open-source sandbox platforms you run and operate yourself:
 Lightweight sandbox runtimes that run directly on your own machine:
 
 - [microsandbox](https://microsandbox.dev): Apache-2.0 local microVM runtime with SDKs. Documents Linux, macOS and Windows hosts and needs no long-running server.
-- [BoxLite](https://boxlite.ai/oss): An embeddable micro-VM runtime with no daemon and no root, running on macOS and Linux.
+- [BoxLite](https://boxlite.ai/oss): An embeddable microVM runtime with no daemon and no root, running on macOS and Linux.
 - [Docker Sandboxes](https://docs.docker.com/ai/sandboxes-api/install/): Experimental JavaScript and TypeScript SDK. Cloud Sandboxes run the same microVM on Docker-managed compute.
 - [Celesto](https://celesto.ai): KVM-backed microVMs, using Firecracker on Linux and QEMU on macOS. Formerly called SmolVM, unrelated to the smol machines entry in this list.
 - [SmolVM (smol machines)](https://smolmachines.com): Open-source microVM engine, plus a hosted smol cloud. Unrelated to Celesto despite the shared former name.
