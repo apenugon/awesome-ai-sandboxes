@@ -64,7 +64,6 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [B3IQ](https://b3iq.org/platform/sandboxes): Isolated Linux microVMs with snapshots, forking, egress Vault secret injection, remote MCP, and TypeScript/Python SDKs.
 - [Baseten Sandboxes](https://docs.baseten.co): Stateful, pause/resumable microVMs built on Blaxel's technology after Baseten's acquisition of Blaxel.
 - [LangSmith Sandboxes](https://docs.langchain.com/langsmith/sandboxes): Snapshot-and-fork sandboxes tied to the LangSmith platform and Deep Agents SDK. Private preview.
-- [Perplexity Sandbox API](https://docs.perplexity.ai/docs/agent-api/tools/sandbox): An isolated container tool inside Perplexity's Agent API, with no access to raw API keys or secrets.
 - [Bunny Sandbox](https://bunny.net/magic-containers/sandbox): Disposable gVisor sandboxes from Bunny's Magic Containers, with an agent pre-installed.
 - [Maritime](https://maritime.sh): Per-workload VM isolation with ephemeral Sandboxes and persistent "Agent Boxes" that wake in about 0.6 s and keep state at `/data`. TypeScript, Python, REST, CLI and MCP, priced $0.0055â€“$0.18/vCPU-hr with concurrency tiers from 5 to 500 machines.
 - [Oblien](https://oblien.com): Firecracker microVMs that sleep on idle and wake on request, with disk-snapshot versioning. TypeScript SDK and REST API from $5/mo, built around per-customer namespace isolation for resellers and MSPs.
@@ -109,6 +108,7 @@ Open-source libraries and CLIs that run no sandbox infrastructure of their own â
 - [sandboxrouting](https://socket.dev/npm/package/sandboxrouting): Routes across 108+ sandbox providers. Picks one with free usage left and fails over when a provider refuses, tracking cost per sandbox. SDK, REST API, CLI or MCP server.
 - [ComputeSDK](https://github.com/vercel/computesdk): A TypeScript interface that dispatches to E2B, Modal, Railway, Daytona, Vercel and others based on your configured credentials.
 - [cased/sandboxes](https://github.com/cased/sandboxes): A Python library and CLI for a standardized interface across E2B, Modal, Daytona, Hopx, Vercel, Sprites and experimental Cloudflare. Switch providers with a one-line change.
+- [Sandcovery](https://www.sandcovery.com): Routes across 133+ sandbox providers by price, start time or uptime, with no markup on your own provider keys and a 50 free-vCPU-hour/month tier. CLI, npm and PyPI packages, beta status.
 
 ## WASM and isolate sandboxes
 
