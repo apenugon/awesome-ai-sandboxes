@@ -76,6 +76,7 @@ Hosted, pay-as-you-go sandbox services built specifically for AI agents:
 - [Watasu](https://watasu.io): EU-resident, per-second-billed Linux sandboxes reachable over SSH, HTTP or an SDK, positioned as a data-residency alternative to E2B and Daytona.
 - [Groundbox](https://groundbox.dev): Firecracker VMs with pause/resume/snapshot (memory and disk preserved) and 24-hour preview URLs, $20/mo with a $1 free trial.
 - [StateSet Sandbox](https://docs.stateset.com): Self-hosted Kubernetes infrastructure with four selectable isolation runtimes (container, gVisor, Firecracker microVM or Kata/QEMU, gVisor by default), bundled with Claude Code and the StateSet CLI for commerce and inventory agents.
+- [Cyqle](https://cyqle.in): Marketed as "your AI agent's own cloud computer," with a free tier and API. Isolation technology and GUI-desktop specifics are unconfirmed from public sources.
 
 ## App platforms with sandboxes
 
@@ -141,10 +142,9 @@ Full GUI virtual desktops that an agent drives with screenshots and clicks, rath
 - [Orgo](https://orgo.ai): Full Linux or Windows desktop VMs ready in under 500 ms, reachable over API, SDK, CLI, MCP, SSH or VNC.
 - [Simular](https://www.simular.ai): A cloud computer shared by existing coding agents (Claude Code, Codex, Cursor, ChatGPT) over one remote MCP server.
 - [Cyberdesk](https://cyberdesk.io): Open-source virtual desktops on KubeVirt, self-hostable on any Kubernetes cluster.
-- [Computer Use Cloud](https://computeruse.run): A managed Linux desktop and browser in one sandbox, with a Python SDK and model-agnostic agent support.
+- [Computer Use Cloud](https://computeruse.run): A Linux desktop and browser sharing one sandbox, with a Python SDK and model-agnostic agent support. Preview, waitlist only — the hosted API isn't live yet.
 - [Panes](https://usepanes.com/?ref=list): Windows Server desktops for agents, driven over one remote MCP server, Python and TypeScript SDKs or a REST API, with live takeover in the browser. Desktop Excel, Word and PowerPoint activate with your own eligible Microsoft 365 plan. Billed by the second, with nothing charged while stopped.
 - [Kubi](https://trykubi.com): Disposable Linux desktop VMs (Debian 13, 4 vCPU/8 GB, EU region), with pause/resume and snapshot-to-template, exposing a full desktop (screenshots, clicks, accessibility tree) through one TypeScript SDK.
-- [Cyqle](https://cyqle.in): Shared, browser-accessible cloud Linux desktops marketed as "your AI agent's own cloud computer," with a free tier and API.
 - [Cubicles](https://cubicles.cloud): Persistent, browser-accessible desktop computers for agents, pre-installed with Chrome, VS Code, Docker and agent frameworks like Claude Code and Codex. Subscription pricing from $12/mo, sleep when idle with files kept. Not the same product as Cubicle (cubicle.sh).
 
 ## Mobile OS sandboxes
